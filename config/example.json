@@ -1,0 +1,8 @@
+{
+  "policy_max_ttl_days": 90,
+  "fields": [
+    {"name":"user_phone","pii":true,"ttl_days":null,"delete_path":null,"owner":"growth"},
+    {"name":"user_email","pii":true,"ttl_days":365,"delete_path":"jobs.purge_email","owner":"growth"},
+    {"name":"contact_address","pii":false,"ttl_days":30,"delete_path":"jobs.purge","owner":""}
+  ]
+}
